@@ -38,9 +38,15 @@ Repository coming soon.
 
 3. Data Analysis Projects
 
-Exploring data analysis, visualisation and data-driven problem-solving.
+Eswatini Socioeconomic Data Analysis
 
-Project in development.
+A Python data science project analysing Eswatini's socioeconomic trends from 2000 to 2024 using World Bank data.
+
+Technologies: Python, Pandas, NumPy, Matplotlib, Seaborn.
+
+Key work: Data collection through an API, data cleaning, exploratory data analysis, statistical analysis and visualisation.
+
+"View Project on GitHub" (https://github.com/patric-man79/Eswatini-Data-Analysis)
 
 📜 Certifications
 
